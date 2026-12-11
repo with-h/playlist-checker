@@ -1,0 +1,10 @@
+*
+!.gitignore
+!README.md
+!README.ru.md
+!requirements.txt
+!analyze.py
+!analyze_stable.py
+!playlist.example.json
+
+!security-export.py

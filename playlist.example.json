@@ -1,0 +1,4 @@
+[
+  {"title": "Demo Track 1", "act": "Act I", "position": 1},
+  {"title": "Demo Track 2", "act": "Act II", "position": 2, "aliases": ["Alternative Title"]}
+]
